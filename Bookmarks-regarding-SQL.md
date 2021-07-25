@@ -1,3 +1,3 @@
 ### Mysql 함수 검색
-https://dev.mysql.com/doc/relnotes/mysql/8.0/en/
+https://dev.mysql.com/doc/refman/8.0/en/
 
