@@ -1,4 +1,4 @@
-## Insert
+## INSERT
 - INSERT INTO {tableName} VALUES {value_list}
 
 ### 특정 컬럼에 넣기
