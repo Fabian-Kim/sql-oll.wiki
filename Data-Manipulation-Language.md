@@ -15,3 +15,9 @@
 ### 특정 행의 값을 지정하여 수정하기
 - UPDATE 테이블명 SET 컬럼 = 값 WHERE 조건;
 - e.g. UPDATE salary SET  salary = salary + 100 WHERE  id=2;
+
+
+
+## DELETE
+- DELETE FROM 테이블명; -> 전체 데이터 삭제
+- DELETE FROM 테이블명 WHERE 조건식; -> 특정 조건에 맞는 행/열만 삭제
