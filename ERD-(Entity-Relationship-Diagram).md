@@ -7,6 +7,8 @@
 - One to Many, Many to Many
   One쪽은 '|', Many 쪽은 'o'
 
+***
+
 ## 데이터 타입
 ### 숫자
  - 정수 : tinyint(), smallint(), mediumint(), int(), bigint()
