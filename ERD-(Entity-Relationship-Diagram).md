@@ -16,6 +16,7 @@
 ### 문자
  - varchar() : 다양한 글자 수
  - char() : 글자수 일정
+ - str_to_date 와 같은 함수를 사용해서 string을 date 속성으로 바꾸기도 함
 ### 날짜
  - date()
  - datetime()
